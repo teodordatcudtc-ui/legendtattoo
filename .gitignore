@@ -1,0 +1,42 @@
+# dependencies (evită push node_modules – foarte mare)
+node_modules
+.pnp
+.pnp.js
+
+# build / output (evită push .next – foarte mare)
+.next
+out
+build
+dist
+*.tsbuildinfo
+
+# misc
+.DS_Store
+Thumbs.db
+*.pem
+.env
+.env*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# vercel
+.vercel
+
+# typescript
+next-env.d.ts
+
+# IDE / editor
+.idea
+.vscode
+*.swp
+*.swo
+*.sublime-*
+
+# arhive (pot depăși 100 MB pe GitHub)
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz
